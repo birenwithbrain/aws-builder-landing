@@ -14,7 +14,7 @@ import {
 } from "lucide-react";
 import { FormEvent, useState } from "react";
 
-const BITLY_URL = "https://bit.ly/46E9xET";
+const BITLY_URL = "https://builder.aws.com?inviteId=731b1886-1796-4516-bbf0-a8e9bcc970e2";
 
 export default function Home() {
   const [menuOpen, setMenuOpen] = useState(false);
